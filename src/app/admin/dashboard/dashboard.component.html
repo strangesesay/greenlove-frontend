@@ -1,0 +1,60 @@
+<div class="admin-layout d-flex">
+  <!-- Sidebar -->
+  <aside class="sidebar d-flex flex-column" [class.collapsed]="!sidebarOpen">
+    <!-- Logo -->
+    <div
+      class="sidebar-header d-flex align-items-center justify-content-between"
+    >
+      <span class="brand" *ngIf="sidebarOpen">🌿 GreenLove</span>
+
+      <button class="toggle-btn" (click)="toggleSidebar()">
+        {{ sidebarOpen ? "◀" : "▶" }}
+      </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="flex-grow-1">
+      <ul class="nav flex-column">
+        <li *ngFor="let item of navItems">
+         <a class="nav-link"
+   [routerLink]="item.route"
+   routerLinkActive="active">
+
+  <i [class]="item.icon"></i>
+  <span *ngIf="sidebarOpen">{{ item.label }}</span>
+
+</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Footer -->
+    <div class="sidebar-footer">
+      <a routerLink="/" class="nav-link logout">
+        <span>🚪</span>
+        <span *ngIf="sidebarOpen">Exit</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-content d-flex flex-column">
+    <!-- Topbar -->
+    <header class="topbar d-flex align-items-center justify-content-between">
+      <div>
+        <h6 class="title">Dashboard</h6>
+        <small class="subtitle">Welcome back, Admin</small>
+      </div>
+
+      <div class="user-box d-flex align-items-center gap-3">
+        <span class="badge-role">Admin</span>
+        <span class="email">admingreenlove.sl</span>
+      </div>
+    </header>
+
+    <!-- Page -->
+    <main class="content-area">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+</div>

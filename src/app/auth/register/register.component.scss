@@ -1,0 +1,221 @@
+/* ============================= */
+/* ROOT DESIGN TOKENS */
+/* ============================= */
+:root {
+  --green-primary: #22c55e;
+  --green-dark: #16a34a;
+  --bg-dark: #0f172a;
+  --bg-glass: rgba(255, 255, 255, 0.08);
+  --border-glass: rgba(255, 255, 255, 0.15);
+  --text-light: rgba(255, 255, 255, 0.85);
+  --text-muted: rgba(247, 245, 245, 0.6);
+}
+
+/* ============================= */
+/* BACKGROUND */
+/* ============================= */
+.login-wrapper {
+  background: linear-gradient(135deg, #0f172a, #064e3b);
+  position: relative;
+  overflow: hidden;
+}
+
+/* soft gradient glow */
+.login-wrapper::before,
+.login-wrapper::after {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(34, 197, 94, 0.25), transparent);
+  filter: blur(100px);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.login-wrapper::before {
+  top: -120px;
+  left: -120px;
+}
+
+.login-wrapper::after {
+  bottom: -120px;
+  right: -120px;
+}
+
+/* ============================= */
+/* CARD */
+/* ============================= */
+.login-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 460px;
+  padding: 2.5rem;
+
+  border-radius: 20px;
+
+  background: var(--bg-glass);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid var(--border-glass);
+
+  box-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Register slightly wider */
+.register-card {
+  max-width: 520px;
+}
+
+/* ============================= */
+/* BRAND */
+/* ============================= */
+.brand-title {
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* ============================= */
+/* TEXT */
+/* ============================= */
+label {
+  color: #ffffff;
+  font-size: 0.85rem;
+}
+
+.text-light {
+  color: var(--text-muted) !important;
+}
+
+/* ============================= */
+/* INPUT GROUP */
+/* ============================= */
+.glass-input {
+  display: flex;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+
+  transition: all 0.25s ease;
+}
+
+/* icon */
+.glass-input .input-group-text {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  padding-left: 12px;
+}
+
+/* input */
+.glass-input .form-control,
+.glass-input .form-select {
+  background: transparent;
+  border: none;
+  color: #fff;
+  padding: 10px 12px;
+}
+
+/* placeholder */
+.glass-input input::placeholder {
+  color: rgba(255, 255, 255, 0.869);
+}
+
+/* focus state */
+.glass-input:focus-within {
+  border-color: var(--green-primary);
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.2);
+}
+
+/* remove bootstrap default focus */
+.form-control:focus,
+.form-select:focus {
+  box-shadow: none;
+}
+
+/* ============================= */
+/* SELECT */
+/* ============================= */
+select.form-select option {
+  color: #ffffff;
+}
+
+/* ============================= */
+/* CHECKBOX */
+/* ============================= */
+.form-check-input {
+  background-color: transparent;
+  border: 1px solid var(--green-primary);
+  cursor: pointer;
+}
+
+.form-check-input:checked {
+  background-color: var(--green-primary);
+  border: none;
+}
+
+.form-check-label {
+  color: #ffffff;
+}
+
+/* ============================= */
+/* BUTTON */
+/* ============================= */
+.login-btn {
+  background: linear-gradient(135deg, var(--green-primary), var(--green-dark));
+  border: none;
+  border-radius: 12px;
+
+  padding: 12px;
+  font-weight: 600;
+
+  transition: all 0.25s ease;
+}
+
+/* hover */
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(34, 197, 94, 0.4);
+}
+
+/* disabled */
+.login-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ============================= */
+/* LINKS */
+/* ============================= */
+.link-green {
+  color: var(--green-primary);
+  text-decoration: none;
+}
+
+.link-green:hover {
+  text-decoration: underline;
+}
+
+/* ============================= */
+/* ALERT */
+/* ============================= */
+.alert {
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+/* ============================= */
+/* SMALL SCREENS */
+/* ============================= */
+@media (max-width: 576px) {
+  .login-card {
+    padding: 2rem;
+  }
+}

@@ -1,0 +1,96 @@
+/* ============================= */
+/* HERO */
+/* ============================= */
+.hero {
+  min-height: 85vh;
+
+  background:
+    linear-gradient(rgba(6, 95, 70, 0.75), rgba(6, 95, 70, 0.85)),
+    url("/20615.jpg") center/cover no-repeat;
+
+  color: #fff;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  margin-bottom: 2rem;
+}
+
+/* ============================= */
+/* BUTTON */
+/* ============================= */
+.btn-green {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #fff;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.btn-green:hover {
+  box-shadow: 0 8px 20px rgba(34, 197, 94, 0.4);
+}
+
+/* ============================= */
+/* SECTIONS */
+/* ============================= */
+.section-title {
+  font-weight: 600;
+}
+
+/* ============================= */
+/* FEATURES */
+/* ============================= */
+.feature-box {
+  padding: 2rem;
+  border-radius: 16px;
+
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  transition: all 0.25s ease;
+}
+
+.feature-box:hover {
+  transform: translateY(-6px);
+}
+
+/* ============================= */
+/* STATS */
+/* ============================= */
+.stats {
+  background: #f9fafb;
+}
+
+.stat-box {
+  padding: 2rem;
+  border-radius: 16px;
+
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.stat-box h3 {
+  color: #16a34a;
+  font-weight: 700;
+}
+
+.stat-box p {
+  margin: 0;
+  color: #6b7280;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.2rem;
+  }
+}

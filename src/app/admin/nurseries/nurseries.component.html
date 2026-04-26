@@ -1,0 +1,43 @@
+<div>
+  <div class="d-flex align-items-center justify-content-between mb-4">
+    <h4 class="fw-semibold mb-0">Nurseries</h4>
+    <button class="btn btn-success btn-sm px-3">+ Add Nursery</button>
+  </div>
+
+  <div class="card border-0 shadow-sm">
+    <div class="card-body">
+      <input [(ngModel)]="search" type="text" class="form-control mb-3" placeholder="Search nurseries...">
+      <table class="table table-hover align-middle mb-0">
+        <thead class="table-light">
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Location</th>
+            <th>Trees in Stock</th>
+            <th>Contact</th>
+            <th>Status</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let n of filtered">
+            <td class="text-muted small">{{ n.id }}</td>
+            <td class="fw-medium">🌱 {{ n.name }}</td>
+            <td>{{ n.location }}</td>
+            <td>{{ n.trees }}</td>
+            <td class="text-muted small">{{ n.contact }}</td>
+            <td>
+              <span class="badge" [class.bg-success]="n.active" [class.bg-secondary]="!n.active">
+                {{ n.active ? 'Active' : 'Inactive' }}
+              </span>
+            </td>
+            <td>
+              <button class="btn btn-sm btn-outline-secondary me-1">Edit</button>
+              <button class="btn btn-sm btn-outline-danger">Delete</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

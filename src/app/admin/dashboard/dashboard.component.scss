@@ -1,0 +1,132 @@
+/* Layout */
+.admin-layout {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ecfdf5, #f0fdf4);
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 260px;
+  transition: all 0.3s ease;
+
+  background: rgba(6, 95, 70, 0.95);
+  backdrop-filter: blur(20px);
+
+  color: #fff;
+  padding: 1rem;
+}
+
+.sidebar.collapsed {
+  width: 80px;
+}
+
+/* Header */
+.sidebar-header {
+  padding: 0.5rem 0;
+  margin-bottom: 1rem;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #4ade80;
+}
+
+/* Toggle */
+.toggle-btn {
+  background: transparent;
+  border: none;
+  color: #ccc;
+  cursor: pointer;
+}
+
+/* Nav */
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 10px 14px;
+  border-radius: 10px;
+
+  color: #d1fae5;
+  text-decoration: none;
+
+  transition: all 0.2s ease;
+}
+
+.nav-link.active {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #fff;
+}
+
+.nav-link.active i {
+  transform: scale(1.15);
+}
+
+.icon {
+  font-size: 1.2rem;
+}
+
+/* Footer */
+.sidebar-footer {
+  margin-top: auto;
+}
+
+.logout {
+  color: #fca5a5;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  flex-grow: 1;
+}
+
+/* TOPBAR */
+.topbar {
+  padding: 1rem 2rem;
+
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(20px);
+
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.title {
+  margin: 0;
+  font-weight: 600;
+}
+
+.subtitle {
+  color: #6b7280;
+}
+
+/* USER */
+.badge-role {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  padding: 5px 10px;
+  border-radius: 8px;
+  color: white;
+  font-size: 0.8rem;
+}
+
+.email {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+/* CONTENT AREA */
+.content-area {
+  padding: 2rem;
+}
+
+/* Cards inside dashboard */
+.card {
+  border-radius: 16px;
+  border: none;
+
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(15px);
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}

@@ -1,0 +1,130 @@
+/* Background */
+.login-wrapper {
+  background: linear-gradient(135deg, #0f172a, #065f46);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Animated glow blobs */
+.login-wrapper::before,
+.login-wrapper::after {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: rgba(34, 197, 94, 0.25);
+  filter: blur(120px);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.login-wrapper::before {
+  top: -100px;
+  left: -100px;
+}
+
+.login-wrapper::after {
+  bottom: -100px;
+  right: -100px;
+}
+
+/* Glass Card */
+.login-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 420px;
+  padding: 2.5rem;
+
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Brand */
+.brand-title {
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+/* Inputs */
+.glass-input {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.glass-input .form-control {
+  background: transparent;
+  border: none;
+  color: #fff;
+}
+
+.glass-input .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.glass-input .input-group-text {
+  background: transparent;
+  border: none;
+  color: #22c55e;
+}
+
+/* Focus */
+.form-control:focus {
+  box-shadow: none;
+  border: none;
+}
+
+/* Button */
+.login-btn {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  border: none;
+  padding: 0.75rem;
+  border-radius: 12px;
+  font-weight: 600;
+  color: #fff;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.login-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(34, 197, 94, 0.4);
+}
+
+.login-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.3);
+}
+
+.login-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Links */
+.link-green {
+  color: #22c55e;
+  text-decoration: none;
+}
+
+.link-green:hover {
+  text-decoration: underline;
+}
+
+/* Text contrast */
+label,
+.form-check-label,
+small {
+  color: rgba(255, 255, 255, 0.8);
+}
